@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <style>
+        #main {
+            text-align: center;
+            font-size: 50px;
+            color: cornflowerblue;
+        }
+
+        #navbar {
+            display: flex;
+            border: 1px solid black;
+            justify-content: space-evenly; 
+        }
+
+        #navbar a {
+            text-decoration: none;
+            color: red;
+            font-size: 25px;
+            /* vertical-align: middle; */
+        }
+
+        #container {
+            width: 100vw;
+
+        }
+
+        #recepie {
+            width: 80%;
+            margin: auto;
+            display: flex;
+            border: 1px solid black;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            /* display: none; */
+        }
+
+        .card {
+            width: 300px;
+            border: 1px solid black;
+            margin-top: 15px;
+            margin-right: 3px;
+        }
+
+        .divimg {
+            position: relative;
+        }
+
+        .divimg img {
+            width: 100%;
+        }
+
+        .rating {
+            position: absolute;
+            bottom: 20px;
+            left: 5px;
+        }
+
+        #revieworder {
+            width: 40%;
+            margin: auto;
+            border: 1px solid black;
+            justify-content: space-around;
+            padding: 100px;
+            background-color: rgb(31, 182, 223);
+            position: absolute;
+            top: 0px;
+            left: 400px;
+            z-index: 1;
+            display: none;
+            box-shadow: 4px 3px darkblue;
+        }
+
+        #revieworder button:hover {
+            background-color: cadetblue;
+            padding: 20px;
+        }
+
+        /* ////////////////////////////////////////////////// */
+        /* FORM CSS */
+        #top {
+            text-align: center;
+            color: #FE9000;
+        }
+
+        #form {
+            flex-direction: row;
+            justify-content: center;
+            border: 1px solid black;
+            gap: 50px;
+            width: 25%;
+            margin: auto;
+            background: linear-gradient(to right, #f12711, #f5af19);
+            opacity: 1;
+            filter: drop-shadow(0 0 8px #00f7ff);
+            padding-left: 100px;
+            display: none;
+
+        }
+
+        #urlBook {
+            height: 30px;
+            font-size: larger;
+            text-align: center;
+        }
+
+        input {
+            margin-top: 50px;
+            margin-bottom: 50px;
+            width: 300px;
+            font-size: larger;
+            text-align: center;
+        }
+
+        #submit12 {
+            width: 16rem;
+        }
+
+        #idDelete {
+            width: 40%;
+            margin: auto;
+            display: none;
+            border: 1px solid black;
+            /* justify-content: center; */
+            flex-direction: column;
+
+        }
+
+        #inId {
+            display: none;
+        }
+
+        #dbtn {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="main">
+        Hotel
+    </div>
+    <div id="navbar" class="flex justify-evenly border">
+        <p><a href="#" id="Allbooks">All Books</a></p>
+        <p><a href="#">cusine</a>
+            <select id="selected">
+                <option value="">Choose Cuisine</option>
+                <option value="Italian">Italian</option>
+                <option value="Mexican">Mexican</option>
+                <option value="Mediterranean">Mediterranean</option>
+                <option value="Asian">Asian</option>
+                <option value="American">American</option>
+                <option value="Indian">Indian</option>
+                <option value="Korean">Korean</option>
+                <option value="Turkish">Turkish</option>
+                <option value="Thai">Thai</option>
+                <option value="Russian">Russian</option>
+                <option value="Pakistani">Pakistani</option>
+                <option value="Japanese">Japanese</option>
+            </select>
+        </p>
+        <p id="review123"><a href="#">review count</a></p>
+        <p><a href="#" id="Addrecepie">Add recepie</a></p>
+        <p><a href="#" id="delete">Delete</a></p>
+    </div>
+    <div id="revieworder">
+        <button id="ten">0 to 10</button>
+        <button id="fifty">10 to 50</button>
+        <button id="hundred">50 to 100</button>
+        <button id="Lowtohigh">Sort</button>
+    </div>
+    <div id="container" class="width: 100vw">
+        <div id="recepie">
+        </div>
+    </div>
+    <div id="idDelete">
+        <form>
+            <legend>Delete Any Thing</legend>
+            <input type="number" id="inId" placeholder="enter value">
+            <button id="dbtn">Delete</button>
+        </form>
+        <p id="displayId"></p>
+    </div>
+    <div id="form">
+        <form>
+            <input type="url" name="url" placeholder="url of Recepie" id="urlRecepie" required><br>
+            <input type="number" name="rating" placeholder="Enter the rating" id="rating" min="0" required><br>
+            <input type="text" name="bName" placeholder="Name of the Recepie" id="uname" required><br>
+            <input type="text" name="cuisine" placeholder="Enter cuisine" id="cuisine" required><br>
+            <input type="number" name="rreview" placeholder="No of Reviews" id="reviewCount" required><br>
+            <input type="submit" id="submit12" value="Enter to ADD">
+        </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+
+</html>

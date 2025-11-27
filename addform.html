@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #top{
+            text-align: center;
+            color:#FE9000;
+        }
+        #form{
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            border: 1px solid black;
+            gap:50px;
+            width:40%;
+            margin:auto;
+            background: linear-gradient(to right, #f12711, #f5af19);
+            opacity: 1;
+            filter: drop-shadow(0 0 8px #00f7ff);
+
+        }
+        #urlBook{
+            height:30px;
+            font-size: larger;
+            text-align: center;
+        }
+        input{
+            margin-top: 50px;
+            margin-bottom: 50px;
+            font-size: larger;
+            text-align: center;
+        }
+        #submit12{
+            width:16rem;
+        }
+    </style>
+</head>
+<body>
+    <div id="top">
+        <h1>ADD RECEPIE OF CHOICE</h1>
+    </div>
+    <div id="form" method="get">
+    <form type="get">
+        <input type="url" name="url" placeholder="url of Recepie" id="urlRecepie"><br>
+        <input type="number" name="rating" placeholder="Enter the rating" id="rating" min="0"><br>
+        <input type="text" name="bName" placeholder="Name of the Recepie" id="uname"><br>
+        <input type="text" name="cuisine" placeholder="Enter cuisine" id="cuisine"><br>
+        <input type="number" name="rreview" placeholder="No of Reviews" id="reviewCount"><br>
+        <input type="submit" id="submit12" value="Enter to ADD">
+        <button id="btn">go back</button>
+    </form>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
